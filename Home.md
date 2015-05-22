@@ -3,7 +3,7 @@ Welcome to the id2210-vt15 wiki!
 # TODO List
 + Round-robin peer selection
 + Check whether Kompics Random PRNG behaves correctly
-+ Implement indirect ping protocol
-+ Implement indirect ping/pong event and handlers
++ ~~Implement indirect ping protocol~~~
++ ~~Implement indirect ping/pong event and handlers~~
 + ~~Increment infection time~~
 + Message ordering
