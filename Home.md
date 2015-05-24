@@ -6,5 +6,5 @@ Welcome to the id2210-vt15 wiki!
 + ~~Implement indirect ping protocol~~~
 + ~~Implement indirect ping/pong event and handlers~~
 + ~~Increment infection time~~
-+ Message ordering
-+ Stop dissemination of membership peers when the infection time is reached
++ ~~Message ordering~~
++ ~~Stop dissemination of membership peers when the infection time is reached~~
