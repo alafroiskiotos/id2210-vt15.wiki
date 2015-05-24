@@ -8,3 +8,4 @@ Welcome to the id2210-vt15 wiki!
 + ~~Increment infection time~~
 + ~~Message ordering~~
 + ~~Stop dissemination of membership peers when the infection time is reached~~
++ Sanitize also when we send PONG
