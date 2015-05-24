@@ -9,3 +9,4 @@ Welcome to the id2210-vt15 wiki!
 + ~~Message ordering~~
 + ~~Stop dissemination of membership peers when the infection time is reached~~
 + Sanitize also when we send PONG
++ Check about infection time. Dead nodes should not get 0 when merged
