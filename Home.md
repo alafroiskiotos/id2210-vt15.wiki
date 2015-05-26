@@ -8,5 +8,5 @@ Welcome to the id2210-vt15 wiki!
 + ~~Increment infection time~~
 + ~~Message ordering~~
 + ~~Stop dissemination of membership peers when the infection time is reached~~
-+ Check about infection time. Dead nodes should not get 0 when merged
-+ Remove dead nodes from the sample served by Croupier or handle them ???
++ ~~Check about infection time. Dead nodes should not get 0 when merged~~
++ ~~Remove dead nodes from the sample served by Croupier or handle them~~
